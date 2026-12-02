@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="I grow software. — Oleh Tatarynov, independent software engineer" width="100%">
+
 ### Oleh Tatarynov — Full-Stack Product Engineer
 
 I build web products end to end — interface, API, database, deployment — and run them myself.
