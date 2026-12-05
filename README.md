@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="I grow software. — Oleh Tatarynov, independent software engineer" width="100%">
+<img src="assets/banner.png" alt="Software that lives. — Oleh Tatarynov, independent software engineer" width="100%">
 
 ### Oleh Tatarynov — Full-Stack Product Engineer
 
