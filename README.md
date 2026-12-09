@@ -1,40 +1,37 @@
-<img src="assets/banner.png" alt="Software that lives. — Oleh Tatarynov, independent software engineer" width="100%">
+<p align="center">
+  <a href="https://exocriador.dev">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-showcase-light.png">
+      <img src="assets/banner-showcase-dark.png" alt="Software that lives. Oleh Tatarynov, independent software engineer" width="100%">
+    </picture>
+  </a>
+</p>
 
-### Oleh Tatarynov — Full-Stack Product Engineer
+I cover the full product cycle from interface design and typed APIs to deployment and operations. Over **20 web products** run in production on my own server and a shared platform core.
 
-I build web products end to end — interface, API, database, deployment — and run them myself.
-Since 2025 I've taken **20 products** from idea to production on my own platform, together with the infrastructure they share.
+[**exocriador.dev**](https://exocriador.dev) &nbsp;&middot;&nbsp; [**LinkedIn**](https://linkedin.com/in/exocriador) &nbsp;&middot;&nbsp; [**Telegram**](https://t.me/exocriador) &nbsp;&middot;&nbsp; [**exocriador@gmail.com**](mailto:exocriador@gmail.com)
 
-[exocriador.dev](https://exocriador.dev) · [LinkedIn](https://linkedin.com/in/exocriador) · [Telegram](https://t.me/exocriador) · [exocriador@gmail.com](mailto:exocriador@gmail.com)
+### Open source
 
----
+<p>
+  <a href="https://github.com/eXocriador/shots"><picture><source media="(prefers-color-scheme: light)" srcset="assets/oss-shots-light.png"><img src="assets/oss-shots-dark.png" alt="shots: Playwright screenshots, visual diffs and WCAG audits" width="32.4%"></picture></a>&nbsp;<a href="https://github.com/eXocriador/qiskit-lab"><picture><source media="(prefers-color-scheme: light)" srcset="assets/oss-qiskit-lab-light.png"><img src="assets/oss-qiskit-lab-dark.png" alt="qiskit-lab: Quantum circuit lab with IBM chip noise models" width="32.4%"></picture></a>&nbsp;<a href="https://github.com/eXocriador/exo-vpn"><picture><source media="(prefers-color-scheme: light)" srcset="assets/oss-exo-vpn-light.png"><img src="assets/oss-exo-vpn-dark.png" alt="exo-vpn: WireGuard and VLESS REALITY in one container" width="32.4%"></picture></a>
+</p>
 
-#### Selected products
+### Selected products
 
-| | |
-|---|---|
-| [**Exointel**](https://exocriador.dev/products/exointel) | Real-time incident monitoring — earthquake, wildfire, air-raid, news and Telegram data merged into verified incidents on one map |
-| [**teamSelf**](https://exocriador.dev/products/teamself) | AI customer support — one installation serves several products, each with its own knowledge base, agents and inbox |
-| [**Verbatim**](https://exocriador.dev/products/verbatim) | Browser voice-over recorder — shows a script line by line and links every take to its line |
-| [**ExoAnima**](https://exocriador.dev/products/exoanima) | ESP32 device builder — editor, 3D view, wiring validation, firmware builds |
-| [**Quantum Lab**](https://exocriador.dev/products/quantum-lab) | Browser playground for quantum circuits, with lessons from one qubit to teleportation |
-| [**SyncWatch**](https://exocriador.dev/products/syncwatch) | Synchronized group video playback with chat, voice and reactions |
+<p>
+  <a href="https://exocriador.dev/products/exointel"><picture><source media="(prefers-color-scheme: light)" srcset="assets/prod-exointel-light.png"><img src="assets/prod-exointel-dark.png" alt="exointel: Real-time event monitoring and OSINT" width="49.2%"></picture></a>&nbsp;<a href="https://exocriador.dev/products/teamself"><picture><source media="(prefers-color-scheme: light)" srcset="assets/prod-teamself-light.png"><img src="assets/prod-teamself-dark.png" alt="teamSelf: Multi-product AI customer support" width="49.2%"></picture></a>
+</p>
+<p>
+  <a href="https://exocriador.dev/products/verbatim"><picture><source media="(prefers-color-scheme: light)" srcset="assets/prod-verbatim-light.png"><img src="assets/prod-verbatim-dark.png" alt="verbatim: Teleprompter, recorder and audio post" width="49.2%"></picture></a>&nbsp;<a href="https://exocriador.dev/products/exoanima"><picture><source media="(prefers-color-scheme: light)" srcset="assets/prod-exoanima-light.png"><img src="assets/prod-exoanima-dark.png" alt="exoanima: Visual ESP32 builder and USB flasher" width="49.2%"></picture></a>
+</p>
 
-#### Platform underneath
+All 20 products, including [**SyncWatch**](https://exocriador.dev/products/syncwatch), [**monosharder**](https://exocriador.dev/products/monosharder), [**hgmk**](https://exocriador.dev/products/hgmk) and [**campus**](https://exocriador.dev/products/campus), are documented on [**exocriador.dev/products**](https://exocriador.dev/products).
 
-- **whitegate** — single sign-on across products with per-product access rules
-- **blackgate** — gateway to AI models with model selection, fallback on failure and call logging
-- **interpulse** — server console for the host, containers, deploys and alerts
-- **exo-kit** — shared toolkit for sign-in, health checks, logging, migrations and bot plumbing
+### Shared platform
 
-All of it runs in Docker on a Linux VPS I administer.
-
-#### Stack
-
-`TypeScript` `React` `Next.js` `Node.js` `Fastify` `Express` `Python` `FastAPI`
-`PostgreSQL` `PostGIS` `Redis` `MongoDB` `Docker` `Claude / OpenAI / Gemini APIs` `MCP`
+Every product builds on the same self-hosted core: [**whitegate**](https://exocriador.dev/products/whitegate) (OIDC single sign-on and per-product admission), [**blackgate**](https://exocriador.dev/products/blackgate) (tiered LLM and speech gateway with live fallback and spend caps), [**interpulse**](https://exocriador.dev/products/interpulse) (host, container, deploy and CVE console), [**botpark**](https://exocriador.dev/products/botpark) (Telegram bot fleet) and [**exo-kit**](https://exocriador.dev/products/exo-kit) (shared TypeScript SDK and Docker archetypes).
 
 ---
 
-Open to remote **contract and part-time** work (15–20 h/week): MVPs, AI features in existing products, backend and infrastructure.
-Most product code is private — happy to walk through it on a call.
+I take on new product launches as well as evolving and cleaning up existing systems. Open to collaboration.
